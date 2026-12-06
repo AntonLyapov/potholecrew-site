@@ -1,0 +1,6 @@
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.55; color: #22201c; background: #fffdf6; }
+h1 { font-size: 1.7rem; margin-bottom: 0.2rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+.meta { color: #6b665c; font-size: 0.9rem; }
+a { color: #b25a00; }
+nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
